@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="en-AU"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="airt-id" content="adelaide-planting-calendar">
+<meta name="airt-version" content="1.0">
+<title>Adelaide planting calendar (general guide only)</title>
+<style>
+@page{size:297mm 210mm;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#fff}
+body{font-family:"Barlow",sans-serif;color:#1d2a22;font-size:8pt;line-height:1.25;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h1,h2,h3,.kick,.pg,.lb,th,.ch,.sh,.chip,.bc b{font-family:"Exo 2",sans-serif}
+.page{width:297mm;height:210mm;padding:9mm 10mm 14mm;position:relative;overflow:hidden;page-break-after:always;background:#fbfaf4}
+.page:last-child{page-break-after:auto}
+header{display:flex;gap:4mm;margin-bottom:4mm;align-items:stretch}
+.stripe{width:2.4mm;border-radius:1mm;background:linear-gradient(#e2793a 0 33%,#2f78b5 33% 66%,#3f9a5a 66%)}
+.kick{font-size:6.8pt;letter-spacing:.06em;text-transform:uppercase;color:#5b6b60;font-weight:600}
+h1{font-size:19pt;line-height:1.1;color:#1d3a2a;font-weight:800;margin:.6mm 0}
+.lede{font-size:9pt;color:#3b4a40}
+h3{font-size:9.5pt;color:#1d3a2a;margin-bottom:1.6mm}
+.box{background:#fff;border:.3mm solid #d8dccf;border-radius:2mm;padding:3.2mm 3.8mm}
+.box p{margin-bottom:1.6mm;font-size:8.4pt}.box ol,.box ul{margin-left:4.5mm;font-size:8.4pt}.box li{margin-bottom:1.2mm}
+.small{font-size:7.4pt!important;color:#55645a}
+.foot{position:absolute;left:10mm;right:10mm;bottom:5mm;display:flex;justify-content:space-between;font-size:6.8pt;color:#55645a;border-top:.25mm solid #d8dccf;padding-top:1.4mm}
+.foot .pg{font-weight:700;color:#1d3a2a}
+/* page 1 */
+.p1{display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:auto auto;gap:4mm}
+.p1 .wide{grid-column:1/-1}
+.gk{display:flex;gap:2.4mm;margin-bottom:2mm;font-size:8.2pt;align-items:flex-start}
+.gk .sw{flex:0 0 5mm;height:5mm;border-radius:1mm;background:var(--c);margin-top:.4mm}
+.kx{margin-top:2.4mm;border-top:.25mm solid #d8dccf;padding-top:2mm}.kx b{font-size:8.4pt;display:block;margin-bottom:1mm}
+.keys{display:flex;flex-direction:column;gap:1mm;font-size:8pt}
+.keys span{display:flex;align-items:center;gap:2mm}
+.k{display:inline-block;width:6mm;height:3.6mm;border-radius:.8mm;border:.25mm solid #55645a;flex:0 0 6mm}
+.k.s{background:#55645a}.k.p{background:repeating-linear-gradient(45deg,#fff 0 .7mm,#c9d1c7 .7mm 1.4mm)}.k.b{background:linear-gradient(#55645a 0 50%,#fff 50%);}
+.chart{display:flex;align-items:flex-end;gap:2.4mm;height:62mm;padding:0 1mm;border-bottom:.3mm solid #55645a;margin-bottom:5.5mm}
+.bc{flex:1;height:100%;position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.bc i{display:block;width:100%;background:#3f9a5a;border-radius:1mm 1mm 0 0;min-height:1mm}
+.bc b{font-size:8.5pt;color:#1d3a2a;margin-bottom:.6mm}
+.bc span{position:absolute;bottom:-4.6mm;font-size:7.6pt;color:#3b4a40}
+/* page 2 */
+.p2{display:grid;grid-template-columns:1fr 52mm;gap:4mm;align-items:start}
+.gt{border-collapse:separate;border-spacing:0;width:100%;table-layout:fixed;font-size:7.6pt}
+.gt th,.gt td{height:6.2mm}
+.gt .gc0{width:6mm}.gt .nm0{width:34mm;text-align:left;font-size:7pt;color:#55645a;padding-left:2mm}
+.gt .mh{font-size:7.2pt;color:#1d3a2a;text-align:center;border-bottom:.3mm solid #55645a;background:transparent}
+.gt .gc{width:6mm;color:#fff;position:relative;border-radius:1mm}
+.gt .gc span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-90deg);white-space:nowrap;font-family:"Exo 2";font-weight:700;font-size:7.4pt;letter-spacing:.04em}
+.gt .nm{text-align:left;font-weight:600;padding:0 2mm;background:#fff;border-bottom:.2mm solid #eceee6;white-space:nowrap}
+.gt .nm small{font-weight:400;color:#6a786e;font-size:6.4pt;margin-left:1.4mm}
+.gt td{border:.45mm solid #fbfaf4;background:#f1f2ea}
+.gt td.cs{background:var(--c)}
+.gt td.cp{background:repeating-linear-gradient(45deg,var(--p) 0 .8mm,#fff .8mm 1.6mm);box-shadow:inset 0 0 0 .35mm var(--c)}
+.gt td.cb{background:linear-gradient(var(--c) 0 50%,var(--p) 50%);box-shadow:inset 0 0 0 .35mm var(--c)}
+.gt td.e{background:#f1f2ea}
+.gt tr:nth-child(11) .gc,.gt tr:nth-child(19) .gc{}
+.side2{display:flex;flex-direction:column;gap:3.4mm}
+.kv{display:flex;gap:2.2mm;margin-bottom:1.6mm;font-size:8pt;align-items:flex-start}.kv .k{margin-top:.5mm}
+.p2 .k.s{background:#7b8a80}.p2 .k.b{background:linear-gradient(#7b8a80 0 50%,#fff 50%)}
+/* months */
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:4mm;height:162mm}
+.card{background:#fff;border:.3mm solid #d8dccf;border-top:1.6mm solid var(--c);border-radius:2mm;padding:3mm 3.6mm;display:flex;flex-direction:column;gap:2.4mm;overflow:hidden}
+.ch{display:flex;justify-content:space-between;align-items:baseline}.ch b{font-size:14pt;color:#1d3a2a}.ch span{font-size:7.4pt;color:#fff;background:var(--c);border-radius:5mm;padding:.4mm 2.4mm;font-weight:600}
+.row{display:flex;gap:2.4mm;align-items:flex-start}
+.lb{flex:0 0 14mm;font-size:7.6pt;font-weight:700;color:#1d3a2a;text-transform:uppercase;letter-spacing:.04em;padding-top:.8mm}
+.chips{display:flex;flex-wrap:wrap;gap:1mm;flex:1}
+.chip{font-size:8pt;font-weight:600;padding:.4mm 1.8mm;border-radius:1mm;color:#1d2a22;border:.3mm solid #7b8a80}
+.chip.s{background:#d9ddd5}.chip.p{background:repeating-linear-gradient(45deg,#fff 0 .8mm,#e4e8e0 .8mm 1.6mm)}
+.chips em{font-size:7.6pt;color:#6a786e}
+.tip{margin-top:auto;font-size:9pt;color:#2b3a30;background:#f3f5ec;border-radius:1.4mm;padding:2mm 2.4mm}
+/* seasons */
+.sgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:4mm;height:162mm}
+.scol{background:#fff;border:.3mm solid #d8dccf;border-top:1.6mm solid var(--c);border-radius:2mm;padding:3mm 3.6mm;overflow:hidden}
+.sh{display:flex;flex-direction:column;margin-bottom:2mm}.sh b{font-size:14pt;color:var(--c)}.sh span{font-size:7.6pt;color:#55645a}
+.sn{font-size:9.4pt;margin-bottom:2.2mm;padding:1.6mm 2mm;background:#f3f5ec;border-radius:1.4mm}.sn b{font-size:11pt;color:var(--c)}
+.sl{font-size:9pt;margin-bottom:3mm}.sl b{display:block;font-size:7.8pt;text-transform:uppercase;letter-spacing:.04em;color:#1d3a2a}
+.scol ul{margin:3mm 0 0 4mm;font-size:9.4pt;border-top:.25mm solid #e1e4da;padding-top:2mm}.scol li{margin-bottom:2.6mm}
+/* notes */
+.p6{display:grid;grid-template-columns:1fr 70mm;gap:4mm;align-items:start}
+.notes{background:#fff;border:.3mm solid #d8dccf;border-radius:2mm;padding:3.2mm 3.8mm;height:150mm}
+.ln{height:10.4mm;border-bottom:.25mm solid #c3c9bd}
+.side6{display:flex;flex-direction:column;gap:3.4mm}
+</style></head><body>
+<section class="page">
+<header><div class="stripe"></div>
+<div class="htext"><div class="kick">Adelaide planting calendar &middot; for home vegie and herb gardens</div>
+<h1>Your Adelaide growing year</h1><p class="lede">What to sow and plant in a home vegie and herb garden, month by month, for Adelaide&#x27;s Mediterranean climate.</p></div>
+</header>
+
+<div class="p1">
+<div class="box"><h3>Adelaide's climate in a nutshell</h3><p>Adelaide has hot, dry summers and mild, wetter winters. That makes two main growing seasons: a <b>warm season</b> from late winter to early summer, and a <b>cool season</b> from late summer through autumn and winter.</p>
+<p>Frosts are light and rare near the coast, but the hills and the northern suburbs can get them from June to August. Summer heat above 35&deg;C is common, so shade and mulch matter.</p></div>
+
+<div class="box"><h3>How to use this guide</h3><ol><li>Check <b>this month's page</b> (pages 3 and 4) for what to sow and plant now.</li>
+<li>Use the <b>year grid</b> (page 2) to plan ahead and see the whole year at a glance.</li>
+<li>Read the <b>season notes</b> (page 5) for tips, then jot down your own on page 6.</li>
+</ol></div>
+
+<div class="box"><h3>Colour groups</h3><div class="gk" style="--c:#e2793a;--p:#fbe3d1"><i class="sw"></i><div><b>Warm-season</b> (10) Love the heat. Sow from late winter, plant out in spring and early summer.</div>
+</div>
+<div class="gk" style="--c:#2f78b5;--p:#d6e6f4"><i class="sw"></i><div><b>Cool-season</b> (7) Grow best in the cool, wet months, mostly sown or planted in autumn and winter.</div>
+</div>
+<div class="gk" style="--c:#3f9a5a;--p:#d9eede"><i class="sw"></i><div><b>Almost all year</b> (7) Easy-going crops you can sow across most of the year, often in two or three windows.</div>
+</div>
+<div class="kx"><b>Cell colours</b><div class="keys"><span><i class="k s"></i>Sow seed</span>
+<span><i class="k p"></i>Plant seedlings, cloves or tubers</span>
+<span><i class="k b"></i>Both</span>
+</div>
+</div>
+</div>
+
+<div class="box wide"><h3>How many of our 24 plants can go in each month</h3><div class="chart"><div class="bc" data-m="1" data-n="5"><b>5</b><i style="height:27.8%"></i><span>Jan</span>
+</div>
+<div class="bc" data-m="2" data-n="6"><b>6</b><i style="height:33.3%"></i><span>Feb</span>
+</div>
+<div class="bc" data-m="3" data-n="10"><b>10</b><i style="height:55.6%"></i><span>Mar</span>
+</div>
+<div class="bc" data-m="4" data-n="9"><b>9</b><i style="height:50.0%"></i><span>Apr</span>
+</div>
+<div class="bc" data-m="5" data-n="9"><b>9</b><i style="height:50.0%"></i><span>May</span>
+</div>
+<div class="bc" data-m="6" data-n="7"><b>7</b><i style="height:38.9%"></i><span>Jun</span>
+</div>
+<div class="bc" data-m="7" data-n="7"><b>7</b><i style="height:38.9%"></i><span>Jul</span>
+</div>
+<div class="bc" data-m="8" data-n="11"><b>11</b><i style="height:61.1%"></i><span>Aug</span>
+</div>
+<div class="bc" data-m="9" data-n="17"><b>17</b><i style="height:94.4%"></i><span>Sep</span>
+</div>
+<div class="bc" data-m="10" data-n="17"><b>17</b><i style="height:94.4%"></i><span>Oct</span>
+</div>
+<div class="bc" data-m="11" data-n="18"><b>18</b><i style="height:100.0%"></i><span>Nov</span>
+</div>
+<div class="bc" data-m="12" data-n="17"><b>17</b><i style="height:94.4%"></i><span>Dec</span>
+</div>
+</div>
+<p class="small">Spring and early summer are the busiest planting months, with autumn a clear second. Even in the quietest months there is always something to put in.</p></div>
+
+</div>
+<div class="foot"><span><b>General guide only; local conditions vary.</b> Check your own soil, microclimate and the weather.</span>
+<span>Made by AiRT Official &middot; github.com/airt-gallery</span>
+<span class="pg">PAGE 1 OF 6</span>
+</div>
+</section>
+<section class="page">
+<header><div class="stripe"></div>
+<div class="htext"><div class="kick">Adelaide planting calendar &middot; for home vegie and herb gardens</div>
+<h1>The year at a glance</h1><p class="lede">One row for each plant, one column for each month. Find the coloured cells to see when to sow or plant it.</p></div>
+</header>
+
+<div class="p2"><table class="gt"><tr><th class="gc0"></th><th class="nm0">Vegie or herb</th><th class='mh'>Jan</th><th class='mh'>Feb</th><th class='mh'>Mar</th><th class='mh'>Apr</th><th class='mh'>May</th><th class='mh'>Jun</th><th class='mh'>Jul</th><th class='mh'>Aug</th><th class='mh'>Sep</th><th class='mh'>Oct</th><th class='mh'>Nov</th><th class='mh'>Dec</th></tr>
+<tr data-name="Tomato" style="--c:#e2793a;--p:#fbe3d1"><td class="gc" rowspan="10" style="background:#e2793a"><span>Warm-season</span>
+</td><th class="nm">Tomato</th><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="cs" data-t="S"></td><td class="cb" data-t="B"></td><td class="cb" data-t="B"></td><td class="cp" data-t="P"></td><td class="cp" data-t="P"></td></tr>
+<tr data-name="Capsicum" style="--c:#e2793a;--p:#fbe3d1"><th class="nm">Capsicum</th><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cb" data-t="B"></td><td class="cp" data-t="P"></td><td class="cp" data-t="P"></td></tr>
+<tr data-name="Chilli" style="--c:#e2793a;--p:#fbe3d1"><th class="nm">Chilli</th><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cb" data-t="B"></td><td class="cp" data-t="P"></td><td class="cp" data-t="P"></td></tr>
+<tr data-name="Eggplant" style="--c:#e2793a;--p:#fbe3d1"><th class="nm">Eggplant</th><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="cs" data-t="S"></td><td class="cb" data-t="B"></td><td class="cp" data-t="P"></td><td class="cp" data-t="P"></td></tr>
+<tr data-name="Cucumber" style="--c:#e2793a;--p:#fbe3d1"><th class="nm">Cucumber</th><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="cs" data-t="S"></td><td class="cb" data-t="B"></td><td class="cb" data-t="B"></td><td class="cb" data-t="B"></td></tr>
+<tr data-name="Zucchini" style="--c:#e2793a;--p:#fbe3d1"><th class="nm">Zucchini</th><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="cs" data-t="S"></td><td class="cb" data-t="B"></td><td class="cb" data-t="B"></td><td class="cb" data-t="B"></td></tr>
+<tr data-name="Pumpkin" style="--c:#e2793a;--p:#fbe3d1"><th class="nm">Pumpkin</th><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td></tr>
+<tr data-name="Sweet corn" style="--c:#e2793a;--p:#fbe3d1"><th class="nm">Sweet corn</th><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td></tr>
+<tr data-name="Bush beans" style="--c:#e2793a;--p:#fbe3d1"><th class="nm">Bush beans</th><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td></tr>
+<tr data-name="Basil" style="--c:#e2793a;--p:#fbe3d1"><th class="nm">Basil<small>herb</small></th><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="cs" data-t="S"></td><td class="cb" data-t="B"></td><td class="cb" data-t="B"></td><td class="cb" data-t="B"></td></tr>
+<tr data-name="Peas" style="--c:#2f78b5;--p:#d6e6f4"><td class="gc" rowspan="7" style="background:#2f78b5"><span>Cool-season</span>
+</td><th class="nm">Peas</th><td class="e"></td><td class="e"></td><td class="e"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="e"></td><td class="e"></td><td class="e"></td></tr>
+<tr data-name="Fava beans" style="--c:#2f78b5;--p:#d6e6f4"><th class="nm">Fava beans</th><td class="e"></td><td class="e"></td><td class="e"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td></tr>
+<tr data-name="Broccoli" style="--c:#2f78b5;--p:#d6e6f4"><th class="nm">Broccoli</th><td class="e"></td><td class="e"></td><td class="cb" data-t="B"></td><td class="cb" data-t="B"></td><td class="cp" data-t="P"></td><td class="cp" data-t="P"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td></tr>
+<tr data-name="Kale" style="--c:#2f78b5;--p:#d6e6f4"><th class="nm">Kale</th><td class="e"></td><td class="cs" data-t="S"></td><td class="cb" data-t="B"></td><td class="cb" data-t="B"></td><td class="cp" data-t="P"></td><td class="cp" data-t="P"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td></tr>
+<tr data-name="Spinach" style="--c:#2f78b5;--p:#d6e6f4"><th class="nm">Spinach</th><td class="e"></td><td class="e"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td></tr>
+<tr data-name="Garlic" style="--c:#2f78b5;--p:#d6e6f4"><th class="nm">Garlic</th><td class="e"></td><td class="e"></td><td class="cp" data-t="P"></td><td class="cp" data-t="P"></td><td class="cp" data-t="P"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td></tr>
+<tr data-name="Coriander" style="--c:#2f78b5;--p:#d6e6f4"><th class="nm">Coriander<small>herb</small></th><td class="e"></td><td class="e"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="e"></td><td class="e"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="e"></td></tr>
+<tr data-name="Carrot" style="--c:#3f9a5a;--p:#d9eede"><td class="gc" rowspan="7" style="background:#3f9a5a"><span>Almost all year</span>
+</td><th class="nm">Carrot</th><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td></tr>
+<tr data-name="Beetroot" style="--c:#3f9a5a;--p:#d9eede"><th class="nm">Beetroot</th><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td></tr>
+<tr data-name="Potato" style="--c:#3f9a5a;--p:#d9eede"><th class="nm">Potato</th><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="cp" data-t="P"></td><td class="cp" data-t="P"></td><td class="cp" data-t="P"></td><td class="cp" data-t="P"></td><td class="cp" data-t="P"></td><td class="cp" data-t="P"></td></tr>
+<tr data-name="Lettuce" style="--c:#3f9a5a;--p:#d9eede"><th class="nm">Lettuce</th><td class="cb" data-t="B"></td><td class="cb" data-t="B"></td><td class="cb" data-t="B"></td><td class="cb" data-t="B"></td><td class="cb" data-t="B"></td><td class="cb" data-t="B"></td><td class="cb" data-t="B"></td><td class="cb" data-t="B"></td><td class="cb" data-t="B"></td><td class="cb" data-t="B"></td><td class="cb" data-t="B"></td><td class="cb" data-t="B"></td></tr>
+<tr data-name="Silverbeet" style="--c:#3f9a5a;--p:#d9eede"><th class="nm">Silverbeet</th><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td></tr>
+<tr data-name="Radish" style="--c:#3f9a5a;--p:#d9eede"><th class="nm">Radish</th><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td></tr>
+<tr data-name="Parsley" style="--c:#3f9a5a;--p:#d9eede"><th class="nm">Parsley<small>herb</small></th><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="e"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td><td class="cs" data-t="S"></td></tr>
+</table>
+
+<div class="side2"><div class="box"><h3>Cell key</h3><div class="kv"><i class="k s"></i><div><b>Sow seed</b> in the ground, or in trays to move later</div>
+</div>
+<div class="kv"><i class="k p"></i><div><b>Plant</b> seedlings, garlic cloves or seed potatoes</div>
+</div>
+<div class="kv"><i class="k b"></i><div><b>Both</b> work that month</div>
+</div>
+
+<p class="small">Cell colour shows the group: orange is warm-season, blue is cool-season and green is almost all year.</p></div>
+
+<div class="box"><h3>Reading tips</h3><p>Windows are a guide to the <b>whole</b> window, not a deadline. Early in a window is cooler, late is hotter.</p><p>Staggering sowings every few weeks spreads your harvest.</p></div>
+</div>
+</div>
+<div class="foot"><span><b>General guide only; local conditions vary.</b> Check your own soil, microclimate and the weather.</span>
+<span>Made by AiRT Official &middot; github.com/airt-gallery</span>
+<span class="pg">PAGE 2 OF 6</span>
+</div>
+</section>
+<section class="page">
+<header><div class="stripe"></div>
+<div class="htext"><div class="kick">Adelaide planting calendar &middot; for home vegie and herb gardens</div>
+<h1>January to June</h1><p class="lede">What to sow and plant each month, from the heat of summer into the cool, wet autumn and winter.</p></div>
+</header>
+<div class="mgrid"><div class="card" data-m="1" style="--c:#e2793a"><div class="ch"><b>January</b><span>Summer</span>
+</div>
+
+<div class="row"><span class="lb s">Sow seed</span>
+<div class="chips" data-k="S"><span class="chip s">Carrot</span>
+<span class="chip s">Beetroot</span>
+<span class="chip s">Lettuce</span>
+<span class="chip s">Silverbeet</span>
+<span class="chip s">Radish</span>
+</div>
+</div>
+
+<div class="row"><span class="lb p">Plant</span>
+<div class="chips" data-k="P"><span class="chip p">Lettuce</span>
+</div>
+</div>
+
+<div class="tip">Heat and little rain: water deeply in the morning and mulch well. Shade cloth saves tender seedlings.</div>
+</div>
+<div class="card" data-m="2" style="--c:#e2793a"><div class="ch"><b>February</b><span>Summer</span>
+</div>
+
+<div class="row"><span class="lb s">Sow seed</span>
+<div class="chips" data-k="S"><span class="chip s">Kale</span>
+<span class="chip s">Carrot</span>
+<span class="chip s">Beetroot</span>
+<span class="chip s">Lettuce</span>
+<span class="chip s">Silverbeet</span>
+<span class="chip s">Radish</span>
+</div>
+</div>
+
+<div class="row"><span class="lb p">Plant</span>
+<div class="chips" data-k="P"><span class="chip p">Lettuce</span>
+</div>
+</div>
+
+<div class="tip">Still hot. Start getting cool-season seedlings going in trays in a shady spot.</div>
+</div>
+<div class="card" data-m="3" style="--c:#c9902c"><div class="ch"><b>March</b><span>Autumn</span>
+</div>
+
+<div class="row"><span class="lb s">Sow seed</span>
+<div class="chips" data-k="S"><span class="chip s">Broccoli</span>
+<span class="chip s">Kale</span>
+<span class="chip s">Spinach</span>
+<span class="chip s">Coriander</span>
+<span class="chip s">Carrot</span>
+<span class="chip s">Beetroot</span>
+<span class="chip s">Lettuce</span>
+<span class="chip s">Silverbeet</span>
+<span class="chip s">Radish</span>
+</div>
+</div>
+
+<div class="row"><span class="lb p">Plant</span>
+<div class="chips" data-k="P"><span class="chip p">Broccoli</span>
+<span class="chip p">Kale</span>
+<span class="chip p">Garlic</span>
+<span class="chip p">Lettuce</span>
+</div>
+</div>
+
+<div class="tip">The first real cool change. Time to plant leafy greens and brassicas for autumn and winter.</div>
+</div>
+<div class="card" data-m="4" style="--c:#c9902c"><div class="ch"><b>April</b><span>Autumn</span>
+</div>
+
+<div class="row"><span class="lb s">Sow seed</span>
+<div class="chips" data-k="S"><span class="chip s">Peas</span>
+<span class="chip s">Fava beans</span>
+<span class="chip s">Broccoli</span>
+<span class="chip s">Kale</span>
+<span class="chip s">Spinach</span>
+<span class="chip s">Coriander</span>
+<span class="chip s">Lettuce</span>
+<span class="chip s">Radish</span>
+</div>
+</div>
+
+<div class="row"><span class="lb p">Plant</span>
+<div class="chips" data-k="P"><span class="chip p">Broccoli</span>
+<span class="chip p">Kale</span>
+<span class="chip p">Garlic</span>
+<span class="chip p">Lettuce</span>
+</div>
+</div>
+
+<div class="tip">Soil is warm and the rain is coming back: a great month to plant out autumn seedlings.</div>
+</div>
+<div class="card" data-m="5" style="--c:#c9902c"><div class="ch"><b>May</b><span>Autumn</span>
+</div>
+
+<div class="row"><span class="lb s">Sow seed</span>
+<div class="chips" data-k="S"><span class="chip s">Peas</span>
+<span class="chip s">Fava beans</span>
+<span class="chip s">Spinach</span>
+<span class="chip s">Coriander</span>
+<span class="chip s">Lettuce</span>
+<span class="chip s">Radish</span>
+</div>
+</div>
+
+<div class="row"><span class="lb p">Plant</span>
+<div class="chips" data-k="P"><span class="chip p">Broccoli</span>
+<span class="chip p">Kale</span>
+<span class="chip p">Garlic</span>
+<span class="chip p">Lettuce</span>
+</div>
+</div>
+
+<div class="tip">Plant garlic and sow peas. Frosts can start in the hills and the northern suburbs.</div>
+</div>
+<div class="card" data-m="6" style="--c:#2f78b5"><div class="ch"><b>June</b><span>Winter</span>
+</div>
+
+<div class="row"><span class="lb s">Sow seed</span>
+<div class="chips" data-k="S"><span class="chip s">Peas</span>
+<span class="chip s">Fava beans</span>
+<span class="chip s">Spinach</span>
+<span class="chip s">Lettuce</span>
+<span class="chip s">Radish</span>
+</div>
+</div>
+
+<div class="row"><span class="lb p">Plant</span>
+<div class="chips" data-k="P"><span class="chip p">Broccoli</span>
+<span class="chip p">Kale</span>
+<span class="chip p">Lettuce</span>
+</div>
+</div>
+
+<div class="tip">Cold and wet. Sow only the toughest crops and keep the weeds down.</div>
+</div>
+</div>
+<div class="foot"><span><b>General guide only; local conditions vary.</b> Check your own soil, microclimate and the weather.</span>
+<span>Made by AiRT Official &middot; github.com/airt-gallery</span>
+<span class="pg">PAGE 3 OF 6</span>
+</div>
+</section>
+<section class="page">
+<header><div class="stripe"></div>
+<div class="htext"><div class="kick">Adelaide planting calendar &middot; for home vegie and herb gardens</div>
+<h1>July to December</h1><p class="lede">From the cold of mid-winter, through the spring planting rush, to the start of summer.</p></div>
+</header>
+<div class="mgrid"><div class="card" data-m="7" style="--c:#2f78b5"><div class="ch"><b>July</b><span>Winter</span>
+</div>
+
+<div class="row"><span class="lb s">Sow seed</span>
+<div class="chips" data-k="S"><span class="chip s">Peas</span>
+<span class="chip s">Fava beans</span>
+<span class="chip s">Spinach</span>
+<span class="chip s">Beetroot</span>
+<span class="chip s">Lettuce</span>
+<span class="chip s">Radish</span>
+</div>
+</div>
+
+<div class="row"><span class="lb p">Plant</span>
+<div class="chips" data-k="P"><span class="chip p">Potato</span>
+<span class="chip p">Lettuce</span>
+</div>
+</div>
+
+<div class="tip">The coldest month. Plant potatoes and keep going with peas and fava beans.</div>
+</div>
+<div class="card" data-m="8" style="--c:#2f78b5"><div class="ch"><b>August</b><span>Winter</span>
+</div>
+
+<div class="row"><span class="lb s">Sow seed</span>
+<div class="chips" data-k="S"><span class="chip s">Tomato</span>
+<span class="chip s">Capsicum</span>
+<span class="chip s">Chilli</span>
+<span class="chip s">Peas</span>
+<span class="chip s">Coriander</span>
+<span class="chip s">Beetroot</span>
+<span class="chip s">Lettuce</span>
+<span class="chip s">Silverbeet</span>
+<span class="chip s">Radish</span>
+<span class="chip s">Parsley</span>
+</div>
+</div>
+
+<div class="row"><span class="lb p">Plant</span>
+<div class="chips" data-k="P"><span class="chip p">Potato</span>
+<span class="chip p">Lettuce</span>
+</div>
+</div>
+
+<div class="tip">Days are lengthening. Start tomatoes, capsicum and chilli in trays somewhere warm.</div>
+</div>
+<div class="card" data-m="9" style="--c:#3f9a5a"><div class="ch"><b>September</b><span>Spring</span>
+</div>
+
+<div class="row"><span class="lb s">Sow seed</span>
+<div class="chips" data-k="S"><span class="chip s">Tomato</span>
+<span class="chip s">Capsicum</span>
+<span class="chip s">Chilli</span>
+<span class="chip s">Eggplant</span>
+<span class="chip s">Cucumber</span>
+<span class="chip s">Zucchini</span>
+<span class="chip s">Pumpkin</span>
+<span class="chip s">Bush beans</span>
+<span class="chip s">Basil</span>
+<span class="chip s">Peas</span>
+<span class="chip s">Coriander</span>
+<span class="chip s">Beetroot</span>
+<span class="chip s">Lettuce</span>
+<span class="chip s">Silverbeet</span>
+<span class="chip s">Radish</span>
+<span class="chip s">Parsley</span>
+</div>
+</div>
+
+<div class="row"><span class="lb p">Plant</span>
+<div class="chips" data-k="P"><span class="chip p">Tomato</span>
+<span class="chip p">Potato</span>
+<span class="chip p">Lettuce</span>
+</div>
+</div>
+
+<div class="tip">Spring is here. Warm-season sowing opens up, but cover seedlings if a cold night is forecast.</div>
+</div>
+<div class="card" data-m="10" style="--c:#3f9a5a"><div class="ch"><b>October</b><span>Spring</span>
+</div>
+
+<div class="row"><span class="lb s">Sow seed</span>
+<div class="chips" data-k="S"><span class="chip s">Tomato</span>
+<span class="chip s">Capsicum</span>
+<span class="chip s">Chilli</span>
+<span class="chip s">Eggplant</span>
+<span class="chip s">Cucumber</span>
+<span class="chip s">Zucchini</span>
+<span class="chip s">Pumpkin</span>
+<span class="chip s">Bush beans</span>
+<span class="chip s">Basil</span>
+<span class="chip s">Coriander</span>
+<span class="chip s">Carrot</span>
+<span class="chip s">Beetroot</span>
+<span class="chip s">Lettuce</span>
+<span class="chip s">Silverbeet</span>
+<span class="chip s">Radish</span>
+<span class="chip s">Parsley</span>
+</div>
+</div>
+
+<div class="row"><span class="lb p">Plant</span>
+<div class="chips" data-k="P"><span class="chip p">Tomato</span>
+<span class="chip p">Capsicum</span>
+<span class="chip p">Chilli</span>
+<span class="chip p">Eggplant</span>
+<span class="chip p">Cucumber</span>
+<span class="chip p">Zucchini</span>
+<span class="chip p">Basil</span>
+<span class="chip p">Potato</span>
+<span class="chip p">Lettuce</span>
+</div>
+</div>
+
+<div class="tip">The big month for planting out warm-season seedlings. Watch for snails and slugs.</div>
+</div>
+<div class="card" data-m="11" style="--c:#3f9a5a"><div class="ch"><b>November</b><span>Spring</span>
+</div>
+
+<div class="row"><span class="lb s">Sow seed</span>
+<div class="chips" data-k="S"><span class="chip s">Cucumber</span>
+<span class="chip s">Zucchini</span>
+<span class="chip s">Pumpkin</span>
+<span class="chip s">Sweet corn</span>
+<span class="chip s">Bush beans</span>
+<span class="chip s">Basil</span>
+<span class="chip s">Coriander</span>
+<span class="chip s">Carrot</span>
+<span class="chip s">Beetroot</span>
+<span class="chip s">Lettuce</span>
+<span class="chip s">Silverbeet</span>
+<span class="chip s">Radish</span>
+<span class="chip s">Parsley</span>
+</div>
+</div>
+
+<div class="row"><span class="lb p">Plant</span>
+<div class="chips" data-k="P"><span class="chip p">Tomato</span>
+<span class="chip p">Capsicum</span>
+<span class="chip p">Chilli</span>
+<span class="chip p">Eggplant</span>
+<span class="chip p">Cucumber</span>
+<span class="chip p">Zucchini</span>
+<span class="chip p">Basil</span>
+<span class="chip p">Potato</span>
+<span class="chip p">Lettuce</span>
+</div>
+</div>
+
+<div class="tip">Soil is warm. Plant out the last tender seedlings and mulch before summer.</div>
+</div>
+<div class="card" data-m="12" style="--c:#e2793a"><div class="ch"><b>December</b><span>Summer</span>
+</div>
+
+<div class="row"><span class="lb s">Sow seed</span>
+<div class="chips" data-k="S"><span class="chip s">Cucumber</span>
+<span class="chip s">Zucchini</span>
+<span class="chip s">Pumpkin</span>
+<span class="chip s">Sweet corn</span>
+<span class="chip s">Bush beans</span>
+<span class="chip s">Basil</span>
+<span class="chip s">Carrot</span>
+<span class="chip s">Beetroot</span>
+<span class="chip s">Lettuce</span>
+<span class="chip s">Silverbeet</span>
+<span class="chip s">Radish</span>
+<span class="chip s">Parsley</span>
+</div>
+</div>
+
+<div class="row"><span class="lb p">Plant</span>
+<div class="chips" data-k="P"><span class="chip p">Tomato</span>
+<span class="chip p">Capsicum</span>
+<span class="chip p">Chilli</span>
+<span class="chip p">Eggplant</span>
+<span class="chip p">Cucumber</span>
+<span class="chip p">Zucchini</span>
+<span class="chip p">Basil</span>
+<span class="chip p">Potato</span>
+<span class="chip p">Lettuce</span>
+</div>
+</div>
+
+<div class="tip">Water deeply and mulch. It&#x27;s the last month to sow most of the warm-season crops.</div>
+</div>
+</div>
+<div class="foot"><span><b>General guide only; local conditions vary.</b> Check your own soil, microclimate and the weather.</span>
+<span>Made by AiRT Official &middot; github.com/airt-gallery</span>
+<span class="pg">PAGE 4 OF 6</span>
+</div>
+</section>
+<section class="page">
+<header><div class="stripe"></div>
+<div class="htext"><div class="kick">Adelaide planting calendar &middot; for home vegie and herb gardens</div>
+<h1>Season notes</h1><p class="lede">A few short notes for each Adelaide season, with what starts, what is finishing and what can go in all season.</p></div>
+</header>
+<div class="sgrid"><div class="scol" data-s="Summer" data-n="18" style="--c:#e2793a"><div class="sh"><b>Summer</b><span>December to February</span>
+</div>
+
+<div class="sn"><b>18</b> of our 24 plants can be sown or planted this season.</div>
+
+<div class="sl"><b>Start this season</b> <span data-k="Start this season">none</span>
+</div>
+<div class="sl"><b>Last chance this season</b> <span data-k="Last chance this season">none</span>
+</div>
+<div class="sl"><b>Possible all season</b> <span data-k="Possible all season">Carrot, Beetroot, Lettuce, Silverbeet, Radish</span>
+</div>
+
+<ul><li>It is hot and dry, so water deeply in the morning and mulch to keep the soil cool.</li>
+<li>Shade cloth over seedlings and leafy greens saves them from scorching.</li>
+<li>Warm-season crops are growing fast: pick often to keep zucchini, cucumbers and beans coming.</li>
+<li>Late in the season, start cool-season seedlings in trays in a shady spot.</li>
+</ul>
+</div>
+<div class="scol" data-s="Autumn" data-n="12" style="--c:#c9902c"><div class="sh"><b>Autumn</b><span>March to May</span>
+</div>
+
+<div class="sn"><b>12</b> of our 24 plants can be sown or planted this season.</div>
+
+<div class="sl"><b>Start this season</b> <span data-k="Start this season">Broccoli, Spinach, Garlic, Coriander</span>
+</div>
+<div class="sl"><b>Last chance this season</b> <span data-k="Last chance this season">Garlic, Coriander</span>
+</div>
+<div class="sl"><b>Possible all season</b> <span data-k="Possible all season">Broccoli, Kale, Spinach, Garlic, Coriander, Lettuce, Radish</span>
+</div>
+
+<ul><li>The soil is still warm and the rain comes back: a great time for cool-season crops.</li>
+<li>Plant out leafy greens, broccoli and kale, and sow carrots, beetroot, peas and fava beans.</li>
+<li>Garlic goes in from March to May.</li>
+<li>Watch for caterpillars on young leafy greens and cover seedlings with fine mesh.</li>
+</ul>
+</div>
+<div class="scol" data-s="Winter" data-n="15" style="--c:#2f78b5"><div class="sh"><b>Winter</b><span>June to August</span>
+</div>
+
+<div class="sn"><b>15</b> of our 24 plants can be sown or planted this season.</div>
+
+<div class="sl"><b>Start this season</b> <span data-k="Start this season">none</span>
+</div>
+<div class="sl"><b>Last chance this season</b> <span data-k="Last chance this season">none</span>
+</div>
+<div class="sl"><b>Possible all season</b> <span data-k="Possible all season">Peas, Lettuce, Radish</span>
+</div>
+
+<ul><li>Growth is slow and the soil is cold and wet. Keep the beds weeded and the drainage good.</li>
+<li>Peas, fava beans and spinach keep going, and seed potatoes can be planted from July.</li>
+<li>Frost can nip the hills and northern suburbs, so keep frost cloth or old sheets handy.</li>
+<li>From August, start tomatoes, capsicum and chilli in trays somewhere warm.</li>
+</ul>
+</div>
+<div class="scol" data-s="Spring" data-n="19" style="--c:#3f9a5a"><div class="sh"><b>Spring</b><span>September to November</span>
+</div>
+
+<div class="sn"><b>19</b> of our 24 plants can be sown or planted this season.</div>
+
+<div class="sl"><b>Start this season</b> <span data-k="Start this season">Eggplant, Cucumber, Zucchini, Pumpkin, Bush beans, Basil</span>
+</div>
+<div class="sl"><b>Last chance this season</b> <span data-k="Last chance this season">Coriander</span>
+</div>
+<div class="sl"><b>Possible all season</b> <span data-k="Possible all season">Tomato, Capsicum, Chilli, Eggplant, Cucumber, Zucchini, Pumpkin, Bush beans, Basil, Coriander, Beetroot, Potato, Lettuce, Silverbeet, Radish, Parsley</span>
+</div>
+
+<ul><li>Warm-season sowing opens up, and spring is the biggest planting window of the year.</li>
+<li>Plant out tomato, capsicum, chilli and eggplant seedlings once nights stay mild.</li>
+<li>Sow cucumber, zucchini, pumpkin, sweet corn and beans straight into warm soil.</li>
+<li>Watch for snails and slugs, and mulch the beds before the heat arrives.</li>
+</ul>
+</div>
+</div>
+<div class="foot"><span><b>General guide only; local conditions vary.</b> Check your own soil, microclimate and the weather.</span>
+<span>Made by AiRT Official &middot; github.com/airt-gallery</span>
+<span class="pg">PAGE 5 OF 6</span>
+</div>
+</section>
+<section class="page">
+<header><div class="stripe"></div>
+<div class="htext"><div class="kick">Adelaide planting calendar &middot; for home vegie and herb gardens</div>
+<h1>Notes</h1><p class="lede">Space for your own notes: what worked, what didn&#x27;t, and what you want to try next season.</p></div>
+</header>
+
+<div class="p6"><div class="notes"><h3>My garden notes</h3><div class="ln"></div>
+<div class="ln"></div>
+<div class="ln"></div>
+<div class="ln"></div>
+<div class="ln"></div>
+<div class="ln"></div>
+<div class="ln"></div>
+<div class="ln"></div>
+<div class="ln"></div>
+<div class="ln"></div>
+<div class="ln"></div>
+<div class="ln"></div>
+<div class="ln"></div>
+</div>
+
+<div class="side6"><div class="box"><h3>Good to know</h3><p>General guide only; local conditions vary. Frost, soil, aspect and shelter differ between the coast, the plains and the hills.</p><p>Sowing and planting windows here are a simplified reading of public guides. Always check the seed packet or plant label too.</p></div>
+
+<div class="box"><h3>Where the windows come from</h3><p>Checked against Green Adelaide (SA Government), GardenMaths, Planting Season and the Yates temperate guide. The full list, with dates, is in SOURCES.md in the repo.</p><p>Written in our own words, with our own layout and colours. No logos or brand art.</p></div>
+
+<div class="box"><h3>Three quick wins</h3><ul><li>Mulch every bed before summer.</li>
+<li>Sow little and often.</li>
+<li>Write down what you planted and when.</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="foot"><span><b>General guide only; local conditions vary.</b> Check your own soil, microclimate and the weather.</span>
+<span>Made by AiRT Official &middot; github.com/airt-gallery</span>
+<span class="pg">PAGE 6 OF 6</span>
+</div>
+</section>
+
+<script>(function(){var MM=96/25.4,bad=[];
+function R(e,p){var a=e.getBoundingClientRect(),b=p.getBoundingClientRect();return{l:(a.left-b.left)/MM,r:(a.right-b.left)/MM,t:(a.top-b.top)/MM,b:(a.bottom-b.top)/MM};}
+document.querySelectorAll(".page").forEach(function(pg,i){var n=i+1;
+ var foot=pg.querySelector(".foot"),fr=R(foot,pg);
+ pg.querySelectorAll("*").forEach(function(e){if(e===foot||foot.contains(e))return;var r=R(e,pg);if(r.r-r.l<=0)return;
+  if(r.r>297-8+0.3||r.l<8-0.3)bad.push("page "+n+": off the side "+e.className+" "+e.textContent.slice(0,20));
+  if(r.b>fr.t-0.5)bad.push("page "+n+": into the footer "+e.tagName+"."+e.className+" "+e.textContent.slice(0,20));
+  if(e.scrollHeight>e.clientHeight+1&&getComputedStyle(e).overflow!=="visible"&&e.tagName!=="SECTION")bad.push("page "+n+": clipped "+e.className+" "+e.textContent.slice(0,20));
+  if(e.scrollWidth>e.clientWidth+1&&e.children.length===0&&e.clientWidth>0&&["TD","TH","SPAN","B","DIV","P","LI"].indexOf(e.tagName)>=0&&getComputedStyle(e).display!=="inline")bad.push("page "+n+": text wider than box "+e.tagName+"."+e.className+" "+e.textContent.slice(0,20));
+ });
+ var cs=[].slice.call(pg.querySelectorAll(".card,.scol,.box,.gt,.notes"));
+ for(var a=0;a<cs.length;a++)for(var b=a+1;b<cs.length;b++){var p=R(cs[a],pg),q=R(cs[b],pg);if(p.l<q.r-1&&q.l<p.r-1&&p.t<q.b-1&&q.t<p.b-1&&!cs[a].contains(cs[b])&&!cs[b].contains(cs[a]))bad.push("page "+n+": overlap "+cs[a].className+" / "+cs[b].className);}
+});
+document.querySelectorAll(".card,.scol").forEach(function(c){var last=c.lastElementChild,r=c.getBoundingClientRect(),l=last.getBoundingClientRect();if(l.bottom>r.bottom-2)bad.push("card content too tall "+c.dataset.m+c.dataset.s);});
+window.GRID=[].slice.call(document.querySelectorAll(".gt tr[data-name]")).map(function(tr){return [tr.dataset.name].concat([].slice.call(tr.querySelectorAll("td:not(.gc)")).map(function(td){return td.dataset.t||"";}));});
+window.CARDS=[].slice.call(document.querySelectorAll(".card")).map(function(c){return [+c.dataset.m,[].slice.call(c.querySelectorAll('.chips[data-k="S"] .chip')).map(function(x){return x.textContent;}),[].slice.call(c.querySelectorAll('.chips[data-k="P"] .chip')).map(function(x){return x.textContent;})];});
+window.SEASONS=[].slice.call(document.querySelectorAll(".scol")).map(function(s){return [s.dataset.s,+s.dataset.n];});
+window.CHART=[].slice.call(document.querySelectorAll(".bc")).map(function(b){return [+b.dataset.m,+b.dataset.n];});
+window.LAYOUT_PROBLEMS=bad;window.PAGE_COUNT=document.querySelectorAll(".page").length;})();</script>
+</body></html>
